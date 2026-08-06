@@ -1,4 +1,4 @@
-# Shadcn-UI Template Usage Instructions
+# Teacher Student appointment instruction
 
 ## technology stack
 
